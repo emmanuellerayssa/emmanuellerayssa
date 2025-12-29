@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hello world 👋, my name is Emmanuelle
 
-<!--
-**emmanuellerayssa/emmanuellerayssa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an engineer with 7+ years of experience in software development, passionate about creating solutions that make a difference.
 
-Here are some ideas to get you started:
+Throughout my career, I’ve worked across all phases of the software development lifecycle:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- <b>SRS</b> 📑: I translate business goals into technical requirements.
+- <b>Development</b> 👩🏾‍💻: I solve technical challenges with reliable, maintainable code.
+- <b>Test</b> ✅: I write test protocols and relentlessly poke the software until it proves its reliability. 
+- <b>Deployment</b> 🛫 : I successfully launch applications into production, ensuring seamless operation for users.
+- <b>Customer Success</b> 🥳: I help customers succeed every step of the way.
+- <b>Fun fact⚡</b>: I've worked as a research <b>deep learning engineer</b> and helped a start up detect & track cows on a farm.
+
+Based in Paris 🗼, France 🇫🇷, I’m drawn to projects that matter—where what I do truly makes a difference.
+Open to relocation.
